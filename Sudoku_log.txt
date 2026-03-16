@@ -1,4 +1,0 @@
-
-TODO:
-- Sudoku Class. 3 hours. DONE
-- ILS implementeren
